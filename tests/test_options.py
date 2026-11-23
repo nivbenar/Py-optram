@@ -67,10 +67,35 @@ def test_optram_options_display_is_opt_in(capsys):
     optram_options()
     assert capsys.readouterr().out == ""
 
-    optram_options(show_opts=True)
+    current = optram_options(show_opts=True)
     output = capsys.readouterr().out
-    assert "veg_index = NDVI\n" in output
-    assert "porosity = 0.4\n" in output
+    assert output == (
+        "Option            Value\n"
+        "----------------  -------\n"
+        "veg_index         NDVI\n"
+        "period            full\n"
+        "max_cloud         12\n"
+        "vi_step           0.005\n"
+        "trapezoid_method  linear\n"
+        "SWIR_band         11\n"
+        "max_tbl_size      1000000\n"
+        "rm.low.vi         False\n"
+        "rm.hi.str         False\n"
+        "plot_colors       no\n"
+        "feature_col       ID\n"
+        "edge_points       True\n"
+        "only_vi_str       False\n"
+        "tileid            None\n"
+        "scm_mask          True\n"
+        "overwrite         False\n"
+        "save_img_list     False\n"
+        "resolution        10\n"
+        "area_cover        99.0\n"
+        "porosity          0.4\n"
+    )
+    assert type(current) is dict
+    assert current == optram_options(show_opts=False)
+    assert capsys.readouterr().out == ""
 
 
 @pytest.mark.parametrize("period", ["full", "seasonal"])

@@ -121,7 +121,7 @@ def optram_options(opt_name=None, opt_value=_UNSET, show_opts=False, reset=False
         New value, validated according to ``opt_name``. The implemented
         defaults match rOPTRAM.
     show_opts : bool, default False
-        Print every current option after applying the requested operation.
+        Print current options as a table after applying the requested operation.
     reset : bool, default False
         Restore all implemented options to their rOPTRAM defaults first.
 
@@ -144,6 +144,9 @@ def optram_options(opt_name=None, opt_value=_UNSET, show_opts=False, reset=False
 
     current = dict(_options)
     if show_opts:
+        name_width = max(len("Option"), *(len(name) for name in current))
+        print(f"{'Option':<{name_width}}  Value")
+        print(f"{'-' * name_width}  -------")
         for name, value in current.items():
-            print(f"{name} = {value}")
+            print(f"{name:<{name_width}}  {value}")
     return current
