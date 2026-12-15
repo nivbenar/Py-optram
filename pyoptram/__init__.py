@@ -2,6 +2,10 @@
 # Re-exports the acquisition, transformation, fitting, and soil-moisture
 # functions that form pyOPTRAM's supported interface.
 
+from importlib.metadata import version as _version
+
+__version__ = _version("pyoptram")
+
 from .acquire import (
     acquire_optram_inputs,
     get_cdse_token,

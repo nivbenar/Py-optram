@@ -7,7 +7,29 @@ name = "pyoptram"
 version = "0.1.0"
 description = "Python implementation of the OPTRAM soil moisture model"
 readme = "README.md"
-requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Niv Ben Arie"}]
+maintainers = [{name = "Niv Ben Arie"}]
+keywords = [
+    "OPTRAM",
+    "soil moisture",
+    "remote sensing",
+    "satellite imagery",
+    "Sentinel-2",
+    "vegetation index",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
 dependencies = [
     "geopandas",
     "matplotlib",
@@ -19,6 +41,11 @@ dependencies = [
     "shapely",
     "s2rst==0.4.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/nivbenar/Py-optram"
+Repository = "https://github.com/nivbenar/Py-optram"
+Issues = "https://github.com/nivbenar/Py-optram/issues"
 
 [project.optional-dependencies]
 test = [
