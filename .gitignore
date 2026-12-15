@@ -1,11 +1,21 @@
 # Virtual environments
 .venv/
 venv/
+.release-venv/
+.testpypi-venv/
 
 # Python cache
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.ipynb_checkpoints/
+pytest-temp-*
+.test-tmp-*
+
+# Generated output
+output/
+outputs_yuma/
+examples/outputs_yuma/
 
 # Packaging
 *.egg-info/
