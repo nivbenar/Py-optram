@@ -66,4 +66,6 @@ pyoptram is developed for behavioral compatibility with
 - [MIT License](LICENSE)
 - [Repository](https://github.com/nivbenar/Py-optram)
 - [Documentation](https://github.com/nivbenar/Py-optram/blob/main/docs/user-guide.md)
+- [API reference](https://github.com/nivbenar/Py-optram/blob/main/docs/api.md)
+- [Methodology](https://github.com/nivbenar/Py-optram/blob/main/docs/methodology.md)
 - [Contributing guide](CONTRIBUTING.md)
