@@ -1,4 +1,4 @@
-# pyoptram
+# pyoptram user guide
 
 `pyoptram` is a Python implementation of core OPTRAM workflow steps inspired by [rOPTRAM](https://github.com/ropensci/rOPTRAM).
 
@@ -162,7 +162,7 @@ are ignored, matching rOPTRAM. Use `output_parquet` to persist the
 returned table to a caller-selected Parquet path, which R can read with
 `arrow::read_parquet()`.
 
-### VI–STR compatibility notes
+### VI-STR compatibility notes
 
 The remaining compatibility differences in this workflow are:
 
